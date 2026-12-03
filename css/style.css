@@ -793,6 +793,27 @@ address {
   margin-top: 28px;
 }
 
+/* Logos officiels : Notaires de Corse et Marianne « Notaire » (3 décembre 2026) */
+.logos-officiels {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  margin-top: 28px;
+}
+
+.logos-officiels .logo-corse {
+  margin-top: 0;
+}
+
+.logo-marianne {
+  display: block;
+  width: 112px;
+  height: auto;
+  padding-left: 26px;
+  border-left: 1px solid rgba(222, 223, 216, 0.16);
+  box-sizing: content-box;
+}
+
 .pied__liens {
   display: grid;
   align-content: start;
@@ -1953,6 +1974,7 @@ address {
 .cadre-commode { object-position: 50% 55%; }
 .cadre-devanture { object-position: 50% 42%; }
 .cadre-attente { object-position: 50% 72%; }
+.cadre-famille { object-position: 22% 50%; }
 
 /* Vos documents, en toute sécurité (accueil) */
 .securite {
